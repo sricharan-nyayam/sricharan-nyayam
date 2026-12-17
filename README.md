@@ -1,6 +1,6 @@
 ![Sricharan Reddy Nyayam — Intelligence, in practice.](./assets/signature.svg)
 
-I explore how intelligence can be engineered into useful software — from computer vision experiments to real frontend systems. AI/ML undergraduate at **NIAT**.
+AI/ML undergraduate at **NIAT**, exploring how intelligent systems and thoughtful software engineering can solve real problems.
 
 ## Selected work
 
@@ -8,18 +8,22 @@ I explore how intelligence can be engineered into useful software — from compu
 
 My project explores needle-free anaemia screening using smartphone eyelid imagery, computer vision and a Python/FastAPI pipeline. A research prototype that requires further calibration and clinical validation.
 
-### [SNARP — UptoSkills](https://github.com/sricharan-nyayam/SNARP-Uptoskills) · Frontend engineering internship
+### [SNARP — UptoSkills](https://github.com/sricharan-nyayam/SNARP-Uptoskills) · Software engineering internship
 
 **Guest Browsing & Authentication-Based Engagement**
 
-Engineered a guest-first experience for a social networking and academic research platform. Visitors can browse public posts and read comments without signing in; Like, Comment and Share actions prompt guests through a reusable, dismissible Login/Signup interface while preserving authenticated workflows. Worked against a shared API contract for public reads and authentication-protected engagement, with frontend tests covering both user journeys.
+Engineered a guest-first experience for a social networking and academic research platform. Visitors can explore public posts and read comments without signing in; Like, Comment and Share trigger a reusable, dismissible Login/Signup interface for guests while preserving authenticated workflows. Contributed to backend authentication and tested frontend guest and signed-in user journeys.
 
-[Explore my implementation →](https://github.com/sricharan-nyayam/SNARP-Uptoskills/tree/feature/guest-frontend)
+[Explore my frontend implementation →](https://github.com/sricharan-nyayam/SNARP-Uptoskills/tree/feature/guest-frontend)
 
 ## Technical toolkit
 
-**Applied AI** — Python · Computer vision · Model evaluation  
-**Product engineering** — JavaScript · React · Vite · REST APIs · Git  
-**Computing foundations** — C++ · Data structures & algorithms
+| Domain | Technologies |
+| :--- | :--- |
+| Intelligence & problem solving | Python · C++ · Data structures & algorithms |
+| Web interfaces | HTML · CSS · JavaScript · React.js |
+| Server-side & APIs | Node.js · Express.js · FastAPI · REST APIs |
+| Data & persistence | SQL · MySQL · MongoDB · DBMS |
+| Engineering workflow | Git · GitHub · Vite |
 
 [Email](mailto:sricharanreddynyayam@gmail.com) · [Repositories](https://github.com/sricharan-nyayam?tab=repositories)
