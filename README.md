@@ -1,33 +1,41 @@
-![Sricharan Reddy Nyayam — Intelligence, in practice.](./assets/identity-photo.svg)
+![Sricharan Reddy Nyayam — Intelligence, in practice.](./assets/engineering-identity.svg)
 
-AI/ML undergraduate at **NIAT**, exploring how intelligent systems and thoughtful software engineering can solve real problems.
+AI/ML undergraduate at **NIAT**. I build computer vision prototypes and web applications, with an emphasis on practical engineering, reproducible work and thoughtful user experiences.
 
 ## Selected work
 
-### [HemaScan](https://github.com/sricharan-nyayam/HemaScan) · AI × Healthcare
+### [HemaScan](https://github.com/sricharan-nyayam/HemaScan) · Personal project · AI × Healthcare
 
-My project explores needle-free anaemia screening using smartphone eyelid imagery, computer vision and a Python/FastAPI pipeline. A research prototype that requires further calibration and clinical validation.
+Computer vision research prototype for smartphone-based anaemia screening, built for DSH Hacks V2.
+
+- Developed an eyelid-image analysis workflow with image-quality checks, pallor features and a Python/FastAPI pipeline.
+- Built a mobile-first screening interface, multilingual explanations and a demonstration dashboard.
+- Documented calibration, evaluation and a 53-test suite. The published default model remains uncalibrated; clinical validation is pending.
+
+**Implementation:** [Vision pipeline](https://github.com/sricharan-nyayam/HemaScan/blob/main/backend/analysis.py) · [API server](https://github.com/sricharan-nyayam/HemaScan/blob/main/backend/app.py) · [Calibration](https://github.com/sricharan-nyayam/HemaScan/blob/main/train/calibrate.py)
 
 ### [SNARP — UptoSkills](https://github.com/sricharan-nyayam/SNARP-Uptoskills) · Full-stack development internship
 
 **Guest Browsing & Authentication-Based Engagement**
 
-Designed and implemented a guest-first experience across the React frontend and Express backend, enabling public post and comment discovery while enforcing authentication for engagement.
+Contributed to a social networking and academic research platform's guest-access initiative, balancing a frictionless browsing experience with authenticated engagement.
 
-- **Frontend:** Built a reusable Login/Signup prompt for guest Like, Comment and Share actions, preserving signed-in workflows and uninterrupted browsing.
-- **Backend:** Opened public post-fetching APIs and protected engagement endpoints with authentication middleware to prevent direct unauthenticated API access.
-- **Quality:** Verified guest and authenticated user journeys, investigated defects, and refined the application without disrupting existing authentication or post functionality.
+- **Application engineering:** Implemented guest routes, reusable Login/Signup prompts for Like, Comment and Share, read-only comment flows, and safe return navigation.
+- **Integration:** Defined and worked against a shared public-read/protected-write API contract. The backend implementation was published in the team's separate branch by Aswini K.
+- **Quality:** Documented 18 passing unit tests, lint/build checks and browser regression scenarios. Full live integration remains unverified in the published frontend branch.
 
-[Explore my frontend implementation →](https://github.com/sricharan-nyayam/SNARP-Uptoskills/tree/feature/guest-frontend)
+**My work:** [Feature branch](https://github.com/sricharan-nyayam/SNARP-Uptoskills/tree/feature/guest-frontend) · [Handoff & test report](https://github.com/sricharan-nyayam/SNARP-Uptoskills/blob/feature/guest-frontend/frontend/FRONTEND_HANDOFF.md)
+
+**Team backend:** [Guest authentication changes](https://github.com/Aswini-K11/SNARP-Uptoskills/tree/guest-browsing-auth)
 
 ## Technical toolkit
 
 | Domain | Technologies |
 | :--- | :--- |
-| Intelligence & problem solving | Python · C++ · Data structures & algorithms |
-| Web interfaces | HTML · CSS · JavaScript · React.js |
-| Server-side & APIs | Node.js · Express.js · FastAPI · REST APIs |
-| Data & persistence | SQL · MySQL · MongoDB · DBMS |
-| Engineering workflow | Git · GitHub · Vite |
+| AI & problem solving | Python · Computer vision · C++ · Data structures & algorithms |
+| Frontend | HTML · CSS · JavaScript · React.js |
+| Backend & APIs | Node.js · Express.js · FastAPI · REST APIs |
+| Databases | SQL · MySQL · PostgreSQL · SQLite · MongoDB · DBMS |
+| Developer workflow | Git · GitHub · Vite |
 
-[Email](mailto:sricharanreddynyayam@gmail.com) · [Repositories](https://github.com/sricharan-nyayam?tab=repositories)
+[Email](mailto:sricharanreddynyayam@gmail.com) · [All repositories](https://github.com/sricharan-nyayam?tab=repositories)
