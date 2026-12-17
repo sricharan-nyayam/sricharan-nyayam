@@ -12,8 +12,8 @@ My goal is to turn ideas into usable applications, understand the engineering be
 
 | Project | Engineering focus |
 | --- | --- |
-| **[HemaScan](https://github.com/sricharanreddynyayam-crypto/HemaScan)**<br>AI × Healthcare · DSH Hacks V2 | Collaborative hackathon prototype for exploring needle-free anaemia screening from smartphone eyelid images. Includes image-quality checks, colour-based analysis, a FastAPI backend and a mobile-first interface. **Research prototype; clinical validation is still required.** |
-| **[SNARP — UptoSkills](https://github.com/sricharanreddynyayam-crypto/SNARP-Uptoskills)**<br>Frontend internship contribution | Social networking and academic research platform. My contribution focuses on guest browsing, React-based feed interactions, reusable authentication prompts, and frontend testing. The project is a fork of the team repository. |
+| **[HemaScan](https://github.com/sricharan-nyayam/HemaScan)**<br>AI × Healthcare · DSH Hacks V2 | Collaborative hackathon prototype for exploring needle-free anaemia screening from smartphone eyelid images. Includes image-quality checks, colour-based analysis, a FastAPI backend and a mobile-first interface. **Research prototype; clinical validation is still required.** |
+| **[SNARP — UptoSkills](https://github.com/sricharan-nyayam/SNARP-Uptoskills)**<br>Frontend internship contribution | Social networking and academic research platform. My contribution focuses on guest browsing, React-based feed interactions, reusable authentication prompts, and frontend testing. The project is a fork of the team repository. |
 
 ## Technical toolkit
 
@@ -34,7 +34,7 @@ My goal is to turn ideas into usable applications, understand the engineering be
 
 I'm interested in internships, collaborative engineering projects and opportunities to learn from experienced developers.
 
-**[Email me](mailto:sricharanreddynyayam@gmail.com)**  ·  **[Explore my repositories](https://github.com/sricharanreddynyayam-crypto?tab=repositories)**
+**[Email me](mailto:sricharanreddynyayam@gmail.com)**  ·  **[Explore my repositories](https://github.com/sricharan-nyayam?tab=repositories)**
 
 ---
 
