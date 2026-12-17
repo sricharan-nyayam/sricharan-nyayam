@@ -1,4 +1,4 @@
-![Sricharan Reddy Nyayam — Intelligence, in practice.](./assets/signature.svg)
+![Sricharan Reddy Nyayam — Intelligence, in practice.](./assets/portrait.svg)
 
 AI/ML undergraduate at **NIAT**, exploring how intelligent systems and thoughtful software engineering can solve real problems.
 
