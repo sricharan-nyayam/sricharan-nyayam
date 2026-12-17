@@ -1,4 +1,4 @@
-![Sricharan Reddy Nyayam — Intelligence, in practice.](./assets/profile-banner.svg)
+![Sricharan Reddy Nyayam — Intelligence, in practice.](./assets/identity.svg)
 
 I explore how intelligence can be engineered into useful software — from computer vision experiments to real frontend systems. AI/ML undergraduate at **NIAT**.
 
