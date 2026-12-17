@@ -1,4 +1,4 @@
-![Sricharan Reddy Nyayam — Intelligence, in practice.](./assets/portrait.svg)
+![Sricharan Reddy Nyayam — Intelligence, in practice.](./assets/identity-photo.svg)
 
 AI/ML undergraduate at **NIAT**, exploring how intelligent systems and thoughtful software engineering can solve real problems.
 
@@ -12,7 +12,7 @@ My project explores needle-free anaemia screening using smartphone eyelid imager
 
 **Guest Browsing & Authentication-Based Engagement**
 
-Designed and implemented a guest-first experience across the React frontend and Express backend, enabling unrestricted browsing of public posts and comments while enforcing authentication for engagement.
+Designed and implemented a guest-first experience across the React frontend and Express backend, enabling public post and comment discovery while enforcing authentication for engagement.
 
 - **Frontend:** Built a reusable Login/Signup prompt for guest Like, Comment and Share actions, preserving signed-in workflows and uninterrupted browsing.
 - **Backend:** Opened public post-fetching APIs and protected engagement endpoints with authentication middleware to prevent direct unauthenticated API access.
