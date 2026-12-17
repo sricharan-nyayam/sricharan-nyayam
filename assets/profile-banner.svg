@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Sricharan Reddy Nyayam — Engineering portfolio</title>
+<desc id="desc">Midnight blue header featuring a teal and violet interconnected computing motif.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081523"/><stop offset="1" stop-color="#152c40"/></linearGradient>
+<linearGradient id="a"><stop stop-color="#40e0c5"/><stop offset="1" stop-color="#a9a5ff"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#b9c9e0" stroke-opacity=".07"/></pattern>
+<radialGradient id="glow"><stop stop-color="#3addc8" stop-opacity=".18"/><stop offset="1" stop-color="#3addc8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="298" rx="17" stroke="#4c6980" stroke-opacity=".55" fill="none"/>
+<rect x="2" y="2" width="1196" height="296" rx="16" fill="url(#grid)"/>
+<ellipse cx="1000" cy="150" rx="200" ry="146" fill="url(#glow)"/>
+<path d="M50 54H85" stroke="url(#a)" stroke-width="4" stroke-linecap="round"/>
+<text x="101" y="60" fill="#afc8d8" font-family="monospace" font-size="17" letter-spacing="3">ENGINEERING PORTFOLIO</text>
+<text x="48" y="121" fill="#f4f7fc" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700">Sricharan Reddy</text>
+<text x="48" y="184" fill="#f4f7fc" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="700">Nyayam</text>
+<text x="50" y="229" fill="#65e3ce" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600">Applied AI / Software development / Computer vision</text>
+<text x="50" y="264" fill="#9bb5c7" font-family="monospace" font-size="17">AI/ML UNDERGRADUATE · NIAT · OPEN TO INTERNSHIPS</text>
+<g transform="translate(826 18)">
+<circle cx="165" cy="132" r="114" fill="none" stroke="#6cdccd" stroke-opacity=".2" stroke-dasharray="4 8"/>
+<circle cx="165" cy="132" r="84" fill="none" stroke="#a9a5ff" stroke-opacity=".25"/>
+<g stroke="#70babf" stroke-width="1.6" stroke-opacity=".75" fill="none"><path d="M165 132L88 68L241 54L290 154L225 232L77 218L38 139L88 68M165 132L241 54M165 132L290 154M165 132L225 232M165 132L77 218M165 132L38 139M88 68L77 218M241 54L225 232M38 139L290 154"/></g>
+<g fill="#132638" stroke="#79e8cf" stroke-width="2.5"><circle cx="88" cy="68" r="8"/><circle cx="241" cy="54" r="8"/><circle cx="290" cy="154" r="8"/><circle cx="225" cy="232" r="8"/><circle cx="77" cy="218" r="8"/><circle cx="38" cy="139" r="8"/></g>
+<circle cx="165" cy="132" r="36" fill="#0a1828" stroke="url(#a)" stroke-width="3"/>
+<path d="M153 118l-14 14 14 14m24-28 14 14-14 14m-8-35-9 42" fill="none" stroke="#aef5e6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
