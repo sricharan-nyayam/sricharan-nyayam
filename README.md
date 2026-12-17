@@ -24,6 +24,11 @@ Contributed to a social networking and academic research platform's guest-access
 - **Integration:** Defined and worked against a shared public-read/protected-write API contract. The backend implementation was published in the team's separate branch by Aswini K.
 - **Quality:** Documented 18 passing unit tests, lint/build checks and browser regression scenarios. Full live integration remains unverified in the published frontend branch.
 
+**Contribution credits:**
+
+- **Sricharan Reddy Nyayam — UI, frontend engineering, API integration and testing**
+- **Aswini K. — backend guest authentication**
+
 **My work:** [Feature branch](https://github.com/sricharan-nyayam/SNARP-Uptoskills/tree/feature/guest-frontend) · [Handoff & test report](https://github.com/sricharan-nyayam/SNARP-Uptoskills/blob/feature/guest-frontend/frontend/FRONTEND_HANDOFF.md)
 
 **Team backend:** [Guest authentication changes](https://github.com/Aswini-K11/SNARP-Uptoskills/tree/guest-browsing-auth)
