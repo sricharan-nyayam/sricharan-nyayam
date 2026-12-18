@@ -41,7 +41,7 @@ Built during Hack Paradise, KAUSHALYA 2.0 at CSVTU Bhilai — an eight-hour prot
 - Implemented rule-based matching for 10 central and Chhattisgarh schemes, showing potential benefits, required documents and application guidance.
 - Integrated optional ElevenLabs speech synthesis and an n8n workflow for configured messaging and spreadsheet delivery.
 
-**Explore:** [Project repository](https://github.com/sricharan-nyayam/saathi) · [Original demo](https://saikumar1125.github.io/saathi/) · [Matching logic](https://github.com/sricharan-nyayam/saathi/blob/main/schemes.js) · [Automation](https://github.com/sricharan-nyayam/saathi/blob/main/n8n-workflow.json)
+**Explore:** [Project repository](https://github.com/sricharan-nyayam/saathi) · [Live demo](https://sricharan-nyayam.github.io/saathi/) · [Matching logic](https://github.com/sricharan-nyayam/saathi/blob/main/schemes.js) · [Automation](https://github.com/sricharan-nyayam/saathi/blob/main/n8n-workflow.json)
 
 ## Technical toolkit
 
