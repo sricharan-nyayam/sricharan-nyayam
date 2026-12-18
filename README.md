@@ -1,4 +1,4 @@
-![Sricharan Reddy Nyayam — Intelligence, in practice.](./assets/engineering-identity.svg)
+![Sricharan Reddy Nyayam — AI/ML, Computer Vision and Full-Stack Development](https://raw.githubusercontent.com/sricharan-nyayam/sricharan-nyayam/a2afb23030a2e675d2f0af9b5b6a27d503f03b86/assets/engineering-identity.svg)
 
 AI/ML undergraduate at **NIAT**. I build computer vision prototypes and web applications, with an emphasis on practical engineering, reproducible work and thoughtful user experiences.
 
