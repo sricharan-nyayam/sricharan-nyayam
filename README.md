@@ -33,6 +33,16 @@ Contributed to a social networking and academic research platform's guest-access
 
 **Team backend:** [Guest authentication changes](https://github.com/Aswini-K11/SNARP-Uptoskills/tree/guest-browsing-auth)
 
+### [Saathi (साथी)](https://github.com/sricharan-nyayam/saathi) · Hackathon project · Voice-first accessibility
+
+Built during Hack Paradise, KAUSHALYA 2.0 at CSVTU Bhilai — an eight-hour prototype for helping rural citizens discover potential welfare schemes through conversational Hindi and English.
+
+- Developed a browser-based voice interface with speech recognition, read-aloud results and tap-to-answer fallbacks.
+- Implemented rule-based matching for 10 central and Chhattisgarh schemes, showing potential benefits, required documents and application guidance.
+- Integrated optional ElevenLabs speech synthesis and an n8n workflow for configured messaging and spreadsheet delivery.
+
+**Explore:** [Project repository](https://github.com/sricharan-nyayam/saathi) · [Original demo](https://saikumar1125.github.io/saathi/) · [Matching logic](https://github.com/sricharan-nyayam/saathi/blob/main/schemes.js) · [Automation](https://github.com/sricharan-nyayam/saathi/blob/main/n8n-workflow.json)
+
 ## Technical toolkit
 
 | Domain | Technologies |
