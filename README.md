@@ -2,7 +2,7 @@
 
 AI/ML undergraduate at **NIAT**. I build computer vision prototypes and web applications, with an emphasis on practical engineering, reproducible work and thoughtful user experiences.
 
-**Open to internship opportunities** in AI/ML, computer vision, software engineering and full-stack development. [Connect with me on LinkedIn](https://www.linkedin.com/in/sricharan-nyayam/).
+[Professional profile and updates on LinkedIn](https://www.linkedin.com/in/sricharan-nyayam/).
 
 ## Selected work
 
