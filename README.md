@@ -59,6 +59,8 @@ This experience helped shape my decision to pursue practical learning beyond cou
 
 **Event information:** [Techfest 2025 announcement](https://www.linkedin.com/posts/techfest_were-live-the-official-website-of-techfest-activity-7366042469928521728-89zV) · [Machine Learning workshop listing](https://unstop.com/workshops-webinars/machine-learning-workshop-techfest-iit-bombay-1576543)
 
+**Experience highlights:** [43-second Techfest cinematic recap](https://www.linkedin.com/feed/update/urn:li:activity:7540371162938208256/) · [MLVERSE 2.0 certificate and workshop reflection](https://www.linkedin.com/feed/update/urn:li:activity:7540363020393320448/)
+
 ### AGENTATHON 2026 — Aurora University | First-year engineering (2025–26)
 
 I began my engineering journey in 2025 and stepped beyond the classroom during my very first academic year by participating in AGENTATHON 2026. The experience introduced me to an AI-focused hackathon environment, collaborative problem-solving and the challenge of exploring practical solutions to real-world problems. It marked an early commitment to learning through hands-on experience and pursuing opportunities in artificial intelligence.
