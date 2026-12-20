@@ -45,7 +45,19 @@ Built during Hack Paradise, KAUSHALYA 2.0 at CSVTU Bhilai — an eight-hour prot
 
 **Explore:** [Project repository](https://github.com/sricharan-nyayam/saathi) · [Live demo](https://sricharan-nyayam.github.io/saathi/) · [Matching logic](https://github.com/sricharan-nyayam/saathi/blob/main/schemes.js) · [Automation](https://github.com/sricharan-nyayam/saathi/blob/main/n8n-workflow.json)
 
-## Hackathons & milestones
+## Technical workshops & hackathons
+
+### MLVERSE 2.0 — Machine Learning Workshop | Techfest, IIT Bombay · December 2025
+
+During my first year of engineering (2025–26), I attended the 29th edition of Techfest at IIT Bombay and chose the MLVERSE 2.0 Machine Learning workshop, held in association with Craw Cyber Security.
+
+- Explored core machine learning concepts, guided coding and real-world AI applications through the workshop program.
+- Gained early exposure to a wider engineering innovation environment, including robotics and technology demonstrations.
+- Received a certificate of participation for successfully attending the Machine Learning workshop.
+
+This experience helped shape my decision to pursue practical learning beyond coursework and develop a stronger foundation in AI/ML.
+
+**Event information:** [Techfest 2025 announcement](https://www.linkedin.com/posts/techfest_were-live-the-official-website-of-techfest-activity-7366042469928521728-89zV) · [Machine Learning workshop listing](https://unstop.com/workshops-webinars/machine-learning-workshop-techfest-iit-bombay-1576543)
 
 ### AGENTATHON 2026 — Aurora University | First-year engineering (2025–26)
 
