@@ -2,6 +2,8 @@
 
 AI/ML undergraduate at **NIAT**. I build computer vision prototypes and web applications, with an emphasis on practical engineering, reproducible work and thoughtful user experiences.
 
+**Open to internship opportunities** in AI/ML, computer vision, software engineering and full-stack development. [Connect with me on LinkedIn](https://www.linkedin.com/in/sricharan-nyayam/).
+
 ## Selected work
 
 ### [HemaScan](https://github.com/sricharan-nyayam/HemaScan) · Personal project · AI × Healthcare
@@ -43,6 +45,12 @@ Built during Hack Paradise, KAUSHALYA 2.0 at CSVTU Bhilai — an eight-hour prot
 
 **Explore:** [Project repository](https://github.com/sricharan-nyayam/saathi) · [Live demo](https://sricharan-nyayam.github.io/saathi/) · [Matching logic](https://github.com/sricharan-nyayam/saathi/blob/main/schemes.js) · [Automation](https://github.com/sricharan-nyayam/saathi/blob/main/n8n-workflow.json)
 
+## Hackathons & milestones
+
+### AGENTATHON 2026 — Aurora University | First-year engineering (2025–26)
+
+I began my engineering journey in 2025 and stepped beyond the classroom during my very first academic year by participating in AGENTATHON 2026. The experience introduced me to an AI-focused hackathon environment, collaborative problem-solving and the challenge of exploring practical solutions to real-world problems. It marked an early commitment to learning through hands-on experience and pursuing opportunities in artificial intelligence.
+
 ## Technical toolkit
 
 | Domain | Technologies |
@@ -54,3 +62,4 @@ Built during Hack Paradise, KAUSHALYA 2.0 at CSVTU Bhilai — an eight-hour prot
 | Developer workflow | Git · GitHub · Vite |
 
 [Email](mailto:sricharanreddynyayam@gmail.com) · [All repositories](https://github.com/sricharan-nyayam?tab=repositories)
+
