@@ -65,6 +65,14 @@ This experience helped shape my decision to pursue practical learning beyond cou
 
 I began my engineering journey in 2025 and stepped beyond the classroom during my very first academic year by participating in AGENTATHON 2026. The experience introduced me to an AI-focused hackathon environment, collaborative problem-solving and the challenge of exploring practical solutions to real-world problems. It marked an early commitment to learning through hands-on experience and pursuing opportunities in artificial intelligence.
 
+### Vibe Coding Hackathon — VNRVJIET, Hyderabad · February 12, 2026
+
+During my first year of engineering (2025–26), I participated in the Vibe Coding Hackathon at VNR Vignana Jyothi Institute of Engineering and Technology, as part of AI-WEEK organized by Krithomedh, the technical club of the Department of CSE (AIML & IoT, R&AI).
+
+The experience marked an early step in my journey toward practical AI exploration, creative problem-solving and hands-on innovation beyond the classroom. I received a certificate recognizing my participation in the hackathon.
+
+**Highlights:** [Certificate of participation](https://drive.google.com/file/d/14HHCicqCUZtNUI6HaejB3HA5X_UWwmS3/view) · [LinkedIn milestone](https://www.linkedin.com/feed/update/urn:li:activity:7540379075601915904/)
+
 ## Technical toolkit
 
 | Domain | Technologies |
