@@ -1,0 +1,33 @@
+{
+  "username": "sricharan-nyayam",
+  "display_name": "Sricharan Reddy Nyayam",
+  "headline": "AI/ML Undergraduate · Software Developer",
+  "location": "India",
+  "bio": "Building practical software and computer-vision prototypes; exploring machine learning, LLM applications and RAG engineering.",
+  "profile_url": "https://github.com/sricharan-nyayam",
+  "linkedin_url": "https://www.linkedin.com/in/sricharan-nyayam/",
+  "email": "sricharanreddynyayam@gmail.com",
+  "featured_projects": [
+    {
+      "name": "HemaScan",
+      "subtitle": "Computer-vision research prototype · AI × Healthcare",
+      "description": "Smartphone eyelid-image analysis prototype with image-quality checks, pallor features and a Python/FastAPI pipeline. Not a diagnostic device.",
+      "url": "https://github.com/sricharan-nyayam/HemaScan",
+      "accent": "#f05252"
+    },
+    {
+      "name": "SNARP — UptoSkills",
+      "subtitle": "Frontend engineering · Guest browsing",
+      "description": "Frontend contribution to guest routes and authenticated engagement flows for a social networking and academic research platform.",
+      "url": "https://github.com/sricharan-nyayam/SNARP-Uptoskills",
+      "accent": "#f05252"
+    },
+    {
+      "name": "Saathi (साथी)",
+      "subtitle": "Voice-first accessibility · Hackathon prototype",
+      "description": "Bilingual voice-first welfare scheme discovery prototype with rule-based matching for 10 central and Chhattisgarh schemes.",
+      "url": "https://github.com/sricharan-nyayam/saathi",
+      "accent": "#f05252"
+    }
+  ]
+}
