@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="260" viewBox="0 0 920 260" role="img" aria-label="Featured projects">
+<rect width="920" height="260" rx="18" fill="#0b0d12"/><rect x="1" y="1" width="918" height="258" rx="17" fill="none" stroke="#26303d"/>
+<text x="34" y="43" fill="#f05252" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">SELECTED WORK / PROJECTS</text>
+<text x="34" y="72" fill="#9ca3af" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="500">A few things I have built or contributed to</text>
+<rect x="28" y="78" width="864" height="44" rx="9" fill="#111720" stroke="#26303d"/>
+<rect x="28" y="78" width="4" height="44" rx="2" fill="#f05252"/>
+<text x="46" y="96" fill="#f3f4f6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">HemaScan</text>
+<text x="46" y="113" fill="#f05252" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600">Computer-vision research prototype · AI × Healthcare</text>
+<text x="430" y="98" fill="#9ca3af" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="500">Smartphone eyelid-image analysis prototype with image-quality checks, pallor f</text>
+<rect x="28" y="130" width="864" height="44" rx="9" fill="#111720" stroke="#26303d"/>
+<rect x="28" y="130" width="4" height="44" rx="2" fill="#f05252"/>
+<text x="46" y="148" fill="#f3f4f6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">SNARP — UptoSkills</text>
+<text x="46" y="165" fill="#f05252" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600">Frontend engineering · Guest browsing</text>
+<text x="430" y="150" fill="#9ca3af" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="500">Frontend contribution to guest routes and authenticated engagement flows for a</text>
+<rect x="28" y="182" width="864" height="44" rx="9" fill="#111720" stroke="#26303d"/>
+<rect x="28" y="182" width="4" height="44" rx="2" fill="#f05252"/>
+<text x="46" y="200" fill="#f3f4f6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700">Saathi (साथी)</text>
+<text x="46" y="217" fill="#f05252" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="600">Voice-first accessibility · Hackathon prototype</text>
+<text x="430" y="202" fill="#9ca3af" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="500">Bilingual voice-first welfare scheme discovery prototype with rule-based match</text>
+<text x="34" y="244" fill="#9ca3af" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="500">Project status and limitations are documented in each repository.</text>
+</svg>
